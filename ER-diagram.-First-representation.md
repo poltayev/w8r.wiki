@@ -1,1 +1,1 @@
-![Waiter (1)](https://user-images.githubusercontent.com/85062755/229345219-b663efed-ca8b-4e77-a692-66dc7fee4171.jpeg)
+![Waiter](https://user-images.githubusercontent.com/85062755/229347378-f01ea792-b918-47b6-b552-84cdf47cc69a.jpeg)
